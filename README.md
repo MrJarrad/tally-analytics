@@ -1,6 +1,6 @@
 # Tally
 
-Cookieless website analytics for understanding how a site performs and deciding what to improve.
+Cookieless website analytics in development, for understanding how a site performs and deciding what to improve.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="images/tally-1.png">
